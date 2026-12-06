@@ -1,0 +1,8 @@
+# Doctors on each service page, in order: exactly those the customer named.
+odontologie: [julieta, cosmin]
+endodontie: [julieta, cosmin]
+parodontologie: [julieta, cosmin]
+chirurgie-dentara: [mihai, cosmin]
+protetica-dentara: [julieta, cosmin]
+pedodontie: [maria, julieta, cosmin]
+ortodontie: [ancuta, julieta, cosmin]
